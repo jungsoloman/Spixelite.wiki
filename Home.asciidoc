@@ -1,0 +1,6 @@
+Welcome to the Spixelite wiki!
+<!DOCTYPE html>
+<head></head>
+<body>
+
+</body>
